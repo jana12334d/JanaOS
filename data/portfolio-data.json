@@ -80,6 +80,17 @@
   ],
   "projects": [
     {
+      "id": "before-the-third-bell",
+      "title": "Before the Third Bell",
+      "description": "Arabic survival horror in a Jeddah hotel. Play both sides of a locked door.",
+      "category": "Games",
+      "tags": ["Godot 4.8", "GDScript", "3D"],
+      "github": "https://github.com/jana12334d/jana123345d.github.io/tree/main/projects/before-the-third-bell",
+      "demo": "https://jana12334d.github.io/jana123345d.github.io/projects/before-the-third-bell/",
+      "showcase": true,
+      "details": "A first-person prototype in development. Three playable characters inherit the consequences of each other's decisions across twelve chapters."
+    },
+    {
       "id": "sentinel-ai",
       "title": "Sentinel AI",
       "description": "An anomaly detection system for network traffic that uses unsupervised learning to identify potential zero-day intrusions.",
