@@ -80,6 +80,21 @@
   ],
   "projects": [
     {
+      "id": "who-is-breathing",
+      "title": "Who Is Breathing?",
+      "description": "Track a missing diver in the Red Sea. Every sonar pulse tells a predator where to find you.",
+      "category": "Games",
+      "tags": [
+        "Three.js",
+        "WebGL 2",
+        "JavaScript"
+      ],
+      "github": "https://github.com/jana12334d/who-is-breathing-showcase",
+      "demo": "https://jana12334d.github.io/jana123345d.github.io/projects/who-is-breathing/",
+      "showcase": true,
+      "details": "An Arabic first-person survival horror prototype. Three divers, six underwater locations and four endings. Watch a 23-second in-engine preview."
+    },
+    {
       "id": "before-the-third-bell",
       "title": "Before the Third Bell",
       "description": "Arabic survival horror in a Jeddah hotel. Play both sides of a locked door.",
