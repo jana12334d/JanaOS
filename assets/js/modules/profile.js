@@ -75,7 +75,7 @@ export async function loadProfile() {
         if (aboutCode) {
             const currentSchool = education.length > 0 ? education[0].school : (profile.university || 'University');
             aboutCode.innerHTML = `<span class="text-purple-400">const</span> <span class="text-yellow-200">${firstName.toLowerCase()}</span> = {
-  focus: [<span class="text-green-300">'AI'</span>, <span class="text-green-300">'Security'</span>],
+  focus: [<span class="text-green-300">'AI'</span>, <span class="text-green-300">'Interactive 3D'</span>],
   creativity: <span class="text-orange-400">true</span>,
   location: <span class="text-green-300">'${currentSchool}'</span>
 };`;

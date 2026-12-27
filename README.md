@@ -1,34 +1,42 @@
-# JanaOS
+# JanaOS · Project explorer
 
-**Jana Mufti · Interactive portfolio**
+A desktop-inspired portfolio for exploring machine learning projects and Arabic games. The project index reads one JSON file and builds a filter for each category.
 
-JanaOS presents my projects, experience and gallery through a desktop-inspired interface. After a short boot sequence, each section loads from a separate JavaScript module. The project list builds its filters from the categories in the data.
+![JavaScript](https://img.shields.io/badge/JavaScript-ES%20modules-154044) ![Data](https://img.shields.io/badge/Data-JSON-93612c)
 
-[My GitHub profile](https://github.com/jana12334d) &nbsp; / &nbsp; [Explore my interactive portfolio](https://jana12334d.github.io/jana123345d.github.io/)
+[![Underwater pursuit from Who Is Breathing?](https://raw.githubusercontent.com/jana12334d/jana123345d.github.io/main/projects/who-is-breathing/media/pursuit.jpg)](https://jana12334d.github.io/jana123345d.github.io/projects/who-is-breathing/)
 
-## Featured work
+*In-engine still from [Who Is Breathing?](https://github.com/jana12334d/who-is-breathing-showcase), one of the projects indexed here.*
 
-[**Before the Third Bell · قبل الرنّة الثالثة**](https://github.com/jana12334d/jana123345d.github.io/tree/main/projects/before-the-third-bell) is an Arabic survival horror game in development. Its three protagonists inherit the consequences of each other's choices.
+[Explore my interactive portfolio](https://jana12334d.github.io/jana123345d.github.io/) · [GitHub profile](https://github.com/jana12334d)
 
-[Watch the in-engine preview](https://jana12334d.github.io/jana123345d.github.io/projects/before-the-third-bell/) &nbsp; / &nbsp; [Explore my data pipeline](https://github.com/jana12334d/heart-pipeline)
+## Run locally
 
-## Run JanaOS locally
+Serve the repository root over HTTP so the browser can import modules and read JSON. The browser loads Tailwind and fonts from a CDN.
 
-From the repository root, run `python3 -m http.server 8000` and open [localhost](http://localhost:8000/). An HTTP server lets the browser load ES modules and local JSON. The page also loads styles from a CDN.
+```sh
+python3 -m http.server 8000 --bind 127.0.0.1
+```
 
-For the Vite workflow, install the dependencies with `npm install` and start `npm run dev`. The development server uses port 3000.
+Open [localhost](http://127.0.0.1:8000/). The static page needs no API key.
 
-| File | Responsibility |
+## Try the interface
+
+| Action | Expected result |
 | --- | --- |
-| [index.html](index.html) | Page structure and navigation |
-| [assets/js/main.js](assets/js/main.js) | Boot sequence and module loading |
-| [assets/js/modules/projects.js](assets/js/modules/projects.js) | Rendering and filtering the project list |
-| [data/portfolio-data.json](data/portfolio-data.json) | Portfolio content |
-| [assets/css/style.css](assets/css/style.css) | Shared interface styles |
+| Select **Data** | The Spark comparison and machine learning notebooks appear. |
+| Select **Games** | Two cards link to design notes and separate previews. |
+| Use Tab and Enter on **All** | All five projects return and the selected button reports its pressed state. |
+| Enable reduced motion and reload | The intro skips straight to the main content. |
 
 <details>
-<summary>Original development workspace</summary>
+<summary><b>Where the code lives</b></summary>
 
-[Open the original AI Studio project](https://ai.studio/apps/ee0c3d28-a2d5-4d27-a8e7-b20e7d92a2e5). If working with Gemini features, keep the key in a local, untracked `.env.local` file using the `GEMINI_API_KEY` variable.
+- [Page shell](index.html) and [startup](assets/js/main.js)
+- [Project renderer](assets/js/modules/projects.js) and [shared styles](assets/css/style.css)
+- [Portfolio records](data/portfolio-data.json) and [experience panel](assets/js/modules/resume.js)
+- [Profile binding](assets/js/modules/profile.js)
+
+Records are trusted local content. Each project needs a title, description, category, tags and GitHub URL. Set `showcase` to true when the link documents a private implementation. Add an optional `demo` URL for the preview button.
 
 </details>

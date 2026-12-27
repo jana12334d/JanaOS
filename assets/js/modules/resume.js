@@ -26,8 +26,8 @@ function renderResume(data, container) {
             <p class="text-accent text-sm">${edu.degree}</p>
             <p class="text-slate-400 text-xs">${edu.concentration}</p>
             <div class="flex justify-between mt-1 text-xs font-mono text-slate-500">
-                <span>${edu.year}</span>
-                <span>GPA: ${edu.gpa}</span>
+                ${edu.year ? `<span>${edu.year}</span>` : ""}
+                ${edu.gpa ? `<span>GPA: ${edu.gpa}</span>` : ""}
             </div>
         </div>
     `).join('');
@@ -36,7 +36,7 @@ function renderResume(data, container) {
     const skillsMap = {
         "Programming Languages": data.skills?.languages || [],
         "AI/ML Tools": data.skills?.ai_tools || [],
-        "Security Tools": data.skills?.security_tools || [],
+        "Interactive 3D": data.skills?.interactive || [],
         "Frameworks": data.skills?.frameworks || []
     };
 
@@ -114,7 +114,7 @@ function renderResume(data, container) {
                     ${skillsHTML}
                 </div>
                 
-                <div class="glass-panel p-5">
+                ${certsHTML ? `<div class="glass-panel p-5">
                     <h3 class="text-lg font-bold text-white mb-4 flex items-center gap-2">
                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-accent"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
                         Certifications
@@ -122,7 +122,7 @@ function renderResume(data, container) {
                     <ul class="list-none">
                         ${certsHTML}
                     </ul>
-                </div>
+                </div>` : ""}
 
                 ${achievementsHTML}
             </div>
@@ -135,10 +135,7 @@ function renderResume(data, container) {
                             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-accent"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
                             System Logs (Experience)
                         </h3>
-                        <a href="assets/resume.pdf" download class="text-xs font-mono bg-accent/10 text-accent border border-accent/20 px-3 py-1.5 rounded hover:bg-accent hover:text-white transition-all flex items-center gap-2">
-                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
-                            EXPORT.PDF
-                        </a>
+                        <a href="${data.links.linkedin}" class="text-accent underline">LinkedIn</a>
                     </div>
                     
                     <div class="space-y-2">

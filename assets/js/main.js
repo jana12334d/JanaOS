@@ -39,11 +39,12 @@ function setupNavigation() {
         link.addEventListener('click', (e) => {
             e.preventDefault();
             const targetId = link.getAttribute('href');
-            const target = document.querySelector(targetId);
+            if (!targetId.startsWith('#') || targetId.length < 2) return;
+            const target = document.getElementById(targetId.slice(1));
             
             if (target) {
                 target.scrollIntoView({
-                    behavior: 'smooth',
+                    behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth',
                     block: 'start'
                 });
             }

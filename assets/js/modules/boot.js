@@ -13,7 +13,7 @@ export function initBootSequence(onComplete) {
     }
 
     // Check if we've already booted this session to avoid annoyance
-    if (sessionStorage.getItem('janaos_booted')) {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || sessionStorage.getItem('janaos_booted')) {
         bootScreen.style.display = 'none';
         if (onComplete) onComplete();
         return;
@@ -21,8 +21,8 @@ export function initBootSequence(onComplete) {
 
     const steps = [
         { text: "Initializing System...", delay: 600 },
-        { text: "AI Module: Active", delay: 800 },
-        { text: "Security Layer: Enabled", delay: 800 },
+        { text: "Project index ready", delay: 800 },
+        { text: "Interface ready", delay: 800 },
         { text: "Jana Mufti — Ready.", delay: 500 }
     ];
 

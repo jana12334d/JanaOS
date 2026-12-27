@@ -1,14 +1,14 @@
 {
   "profile": {
     "name": "Jana Mufti",
-    "title": "AI & Cybersecurity Student",
+    "title": "Computer Science",
     "university": "Effat University",
-    "bio": "Aspiring AI and Cybersecurity specialist.",
-    "tagline": "I’m passionate about designing systems that can learn, adapt, and solve real-world problems — while understanding the vulnerabilities that come with them.",
-    "about": "I am a Computer Science student at Effat University, where I bridge the gap between building intelligent agents and securing the infrastructure they run on.\n\nMy academic journey focuses on Artificial Intelligence and Cybersecurity. I am deeply curious about how systems \"think\" through algorithms and how they can be broken—and subsequently protected—from malicious actors.\n\nBeyond my coursework, I enjoy exploring emerging technologies, building small software projects, and learning about new developments in AI, machine learning, and cybersecurity. I am passionate about creating intelligent systems that are not only powerful but also secure and reliable.",
-    "projects_desc": "Here are some of the projects I have developed throughout my academic journey and personal exploration. They highlight my skills in programming, problem-solving, and my growing interest in Artificial Intelligence and cybersecurity.",
-    "contact_text": "Have a question or want to collaborate? Feel free to reach out. I am currently seeking internship opportunities in Artificial Intelligence, cybersecurity and would love to connect.",
-    "about_image": "https://plus.unsplash.com/premium_photo-1732045755911-fbaccd249dd7?q=80&w=1035&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    "bio": "I build data tools and Arabic games.",
+    "tagline": "From Jeddah, I work across machine learning, interactive 3D and IT reporting.",
+    "about": "I studied Computer Science at Effat University and worked on IT performance reporting at SAUDIA.\n\nMy Spark project compares two classifiers on a shared dataset. In my games, I explore how sound changes the choices available to a player.",
+    "projects_desc": "Browse code, design notes and in-engine game previews.",
+    "contact_text": "Let’s talk about software, analytics or Arabic game design.",
+    "about_image": "https://raw.githubusercontent.com/jana12334d/jana123345d.github.io/main/projects/before-the-third-bell/media/reception.jpg"
   },
   "links": {
     "github": "https://github.com/jana12334d",
@@ -18,67 +18,58 @@
   },
   "education": [
     {
-      "degree": "B.S. Computer Science",
-      "concentration": "Artificial Intelligence & Cybersecurity",
+      "degree": "Computer Science",
       "school": "Effat University",
-      "year": "2023 - Present",
-      "gpa": "3.35/4.0"
+      "concentration": "Artificial Intelligence"
     }
   ],
   "skills": {
     "languages": [
       "Python",
-      "C++",
-      "JavaScript/TypeScript",
-      "SQL",
-      "MySQL"
+      "JavaScript",
+      "TypeScript",
+      "SQL"
     ],
     "ai_tools": [
-      "PyTorch",
-      "TensorFlow",
-      "Scikit-learn",
-      "Pandas",
-      "OpenCV"
+      "Spark MLlib",
+      "scikit-learn",
+      "Streamlit"
     ],
-    "security_tools": [
-      "Wireshark",
-      "Burp Suite",
-      "Metasploit",
-      "Nmap",
-      "Ghidra"
+    "interactive": [
+      "Three.js",
+      "WebGL 2",
+      "Godot",
+      "Blender"
     ],
     "frameworks": [
       "React",
       "Node.js",
-      "FastAPI",
-      "Docker",
       "Git"
     ]
   },
   "experience": [
     {
-      "role": "Security Intern",
-      "company": "CyberDefense Corp",
-      "duration": "Summer 2024",
-      "description": "Assisted in vulnerability assessments of web applications. Automating threat intelligence feeds using Python scripts."
-    },
-    {
-      "role": "Undergraduate Researcher",
-      "company": "AI Safety Lab",
-      "duration": "Jan 2024 - Present",
-      "description": "Researching adversarial attacks on large language models. Co-authored a paper on prompt injection mitigation strategies."
+      "company": "SAUDIA",
+      "role": "IT Performance Management · Co-op",
+      "duration": "2026",
+      "description": "Worked on IT performance reporting and workflow automation with Power BI, Power Apps and Power Automate."
     }
   ],
-  "certifications": [
-    "CompTIA Security+",
-    "AWS Certified Cloud Practitioner",
-    "Google Cybersecurity Professional Certificate"
-  ],
-  "achievements": [
-    "Dean's List (All Semesters)",
-    "1st Place, Effat University Hackathon 2024"
-  ],
+  "certifications": [],
+  "achievements": [],
   "projects": [
+    {
+      "title": "Heart ML Pipeline",
+      "id": "heart",
+      "category": "Data",
+      "tags": [
+        "Spark",
+        "Python",
+        "Streamlit"
+      ],
+      "description": "Compare a linear SVM with a random forest and inspect exported scores in a local dashboard.",
+      "github": "https://github.com/jana12334d/heart-pipeline"
+    },
     {
       "id": "who-is-breathing",
       "title": "Who Is Breathing?",
@@ -92,74 +83,60 @@
       "github": "https://github.com/jana12334d/who-is-breathing-showcase",
       "demo": "https://jana12334d.github.io/jana123345d.github.io/projects/who-is-breathing/",
       "showcase": true,
-      "details": "An Arabic first-person survival horror prototype. Three divers, six underwater locations and four endings. Watch a 23-second in-engine preview."
+      "details": "An Arabic first-person survival horror prototype. Three divers, six underwater locations and four endings. Watch a 23-second in-engine preview.",
+      "cover": "https://raw.githubusercontent.com/jana12334d/jana123345d.github.io/main/projects/who-is-breathing/media/pursuit.jpg"
     },
     {
       "id": "before-the-third-bell",
       "title": "Before the Third Bell",
       "description": "Arabic survival horror in a Jeddah hotel. Play both sides of a locked door.",
       "category": "Games",
-      "tags": ["Godot 4.8", "GDScript", "3D"],
-      "github": "https://github.com/jana12334d/jana123345d.github.io/tree/main/projects/before-the-third-bell",
+      "tags": [
+        "Godot 4.8",
+        "GDScript",
+        "3D"
+      ],
+      "github": "https://github.com/jana12334d/before-the-third-bell-showcase",
       "demo": "https://jana12334d.github.io/jana123345d.github.io/projects/before-the-third-bell/",
       "showcase": true,
-      "details": "A first-person prototype in development. Three playable characters inherit the consequences of each other's decisions across twelve chapters."
+      "details": "A first-person prototype in development. Three playable characters inherit the consequences of each other's decisions across twelve chapters.",
+      "cover": "https://raw.githubusercontent.com/jana12334d/jana123345d.github.io/main/projects/before-the-third-bell/media/reception.jpg"
     },
     {
-      "id": "sentinel-ai",
-      "title": "Sentinel AI",
-      "description": "An anomaly detection system for network traffic that uses unsupervised learning to identify potential zero-day intrusions.",
-      "category": "Cybersecurity",
+      "title": "Machine Learning Labs",
+      "id": "labs",
+      "category": "Data",
       "tags": [
         "Python",
-        "TensorFlow",
-        "Wireshark",
-        "Scikit-learn"
+        "Jupyter"
       ],
-      "github": "https://github.com/jana/sentinel-ai",
-      "demo": "#",
-      "details": "Sentinel AI analyzes packet capture data in real-time. Unlike signature-based IDS, it establishes a baseline of normal network behavior and flags statistical deviations. Achieved 94% accuracy on the NSL-KDD dataset."
+      "description": "Explore sentiment classification by changing the training examples and the classifier.",
+      "github": "https://github.com/jana12334d/Machine--Learning--labs"
     },
     {
-      "id": "neural-style-transfer",
-      "title": "NeuroArt Engine",
-      "description": "A generative art tool that applies the stylistic elements of classic paintings to modern digital photography.",
-      "category": "AI",
+      "id": "burj",
+      "title": "BURJ · بُرج",
+      "category": "Web",
       "tags": [
-        "PyTorch",
         "React",
-        "FastAPI",
-        "OpenCV"
+        "RTL"
       ],
-      "github": "https://github.com/jana/neuroart",
-      "demo": "https://neuroart-demo.com",
-      "details": "Implemented a VGG-19 based style transfer algorithm. Optimized inference time by 40% using model quantization. Built a simple frontend to allow users to upload content and style images."
+      "description": "Explore a bilingual IT operations prototype, from service health to incident investigation.",
+      "github": "https://github.com/jana12334d/BurjPreview"
     }
   ],
   "gallery": [
     {
-      "id": "img1",
-      "src": "https://images.unsplash.com/photo-1677442136019-21780ecad995",
-      "caption": "Neural Network Visualization",
-      "category": "Tech"
+      "id": "game0",
+      "src": "https://raw.githubusercontent.com/jana12334d/jana123345d.github.io/main/projects/who-is-breathing/media/pursuit.jpg",
+      "caption": "Who Is Breathing?",
+      "category": "Games"
     },
     {
-      "id": "img2",
-      "src": "https://images.unsplash.com/photo-1518770660439-4636190af475",
-      "caption": "Software Development",
-      "category": "Photography"
-    },
-    {
-      "id": "img3",
-      "src": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b",
-      "caption": "Cybersecurity",
-      "category": "Tech"
-    },
-    {
-      "id": "img4",
-      "src": "https://images.unsplash.com/photo-1555949963-aa79dcee981c",
-      "caption": "Algorithms and Data Structures",
-      "category": "Photography"
+      "id": "game1",
+      "src": "https://raw.githubusercontent.com/jana12334d/jana123345d.github.io/main/projects/before-the-third-bell/media/reception.jpg",
+      "caption": "Before the Third Bell",
+      "category": "Games"
     }
   ]
 }
